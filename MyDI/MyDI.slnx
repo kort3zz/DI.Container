@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyDI.Container/MyDI.Container.csproj" />
+  <Project Path="MyDI.Demo/MyDI.Demo.csproj" />
+</Solution>
